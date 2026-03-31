@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lab02_3.5_GridViewSpinner</string>
+    <string name="thumbnail_description">This is thumbnail, nothing more.</string>
+    <string name="name">Name:</string>
+    <string name="hint_pizza">Pizza</string>
+    <string name="thumbnail">Thumbnail:</string>
+    <string name="promotion">Promotion:</string>
+    <string name="pizza">Pizza</string>
+    <string name="add_a_new_dish">add a new dish</string>
+</resources>

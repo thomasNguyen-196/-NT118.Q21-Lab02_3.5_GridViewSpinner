@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tv_fill_in_name"
+        android:layout_width="@dimen/tv_width"
+        android:layout_height="wrap_content"
+        android:text="@string/name"
+        android:background="@color/mustard_yellow"
+        android:layout_marginStart="@dimen/tv_pad_start"
+        app:layout_constraintTop_toTopOf="@+id/et_fill_in_name"
+        app:layout_constraintBottom_toBottomOf="@+id/et_fill_in_name"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/et_fill_in_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/pizza"
+        android:layout_marginEnd="@dimen/tv_pad_start"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_fill_in_name"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tv_thumbnail"
+        android:layout_width="@dimen/tv_width"
+        android:layout_height="wrap_content"
+        android:text="@string/thumbnail"
+        android:background="@color/mustard_yellow"
+        android:layout_marginStart="@dimen/tv_pad_start"
+        app:layout_constraintTop_toTopOf="@+id/spinner_thumbnail"
+        app:layout_constraintBottom_toBottomOf="@+id/spinner_thumbnail"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Spinner
+        android:id="@+id/spinner_thumbnail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:spinnerMode="dialog"
+        app:layout_constraintStart_toEndOf="@+id/tv_thumbnail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_fill_in_name"/>
+
+    <TextView
+        android:id="@+id/tv_promotion"
+        android:layout_width="@dimen/tv_width"
+        android:layout_height="wrap_content"
+        android:text="@string/promotion"
+        android:background="@color/mustard_yellow"
+        android:layout_marginStart="@dimen/tv_pad_start"
+        app:layout_constraintTop_toTopOf="@+id/cb_promotion"
+        app:layout_constraintBottom_toBottomOf="@+id/cb_promotion"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <CheckBox
+        android:id="@+id/cb_promotion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@+id/tv_promotion"
+        app:layout_constraintTop_toBottomOf="@+id/spinner_thumbnail" />
+
+    <Button
+        android:id="@+id/btn_add"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/add_a_new_dish"
+        android:textAllCaps="true"
+        app:layout_constraintTop_toBottomOf="@id/cb_promotion"
+        app:layout_constraintStart_toStartOf="@+id/tv_promotion"
+        app:layout_constraintEnd_toEndOf="@+id/et_fill_in_name" />
+
+    <GridView
+        android:id="@+id/gv_dishes"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:numColumns="2"
+        app:layout_constraintTop_toBottomOf="@+id/btn_add"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
